@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "589107601101",
+    "firebase_url": "https://lab6-7e98d-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "lab6-7e98d",
+    "storage_bucket": "lab6-7e98d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589107601101:android:87236dc2c7edd0283bd384",
+        "android_client_info": {
+          "package_name": "com.dthu.lab6_firebase_users"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKvxOTMH5GrGM4On2NT3qLicW-UVjNVMo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
